@@ -1,0 +1,407 @@
+/*
+ * PAYPLAN - Login / Register page
+ * Same look as the dashboard: black background, the PayPlan logo, the purple
+ * welcome banner, dark cards and purple buttons.
+ */
+
+.auth-page {
+  min-height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(380px, 44%) 1fr;
+  background: #000000;
+  color: #f4f5ff;
+  font-family: "Inter", sans-serif;
+}
+
+/* ---------- Left: brand side (like the sidebar + welcome banner) ---------- */
+
+.auth-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 34px 38px;
+  background: #0a0a0a;
+  border-right: 1px solid #1c1c1c;
+  min-width: 0;
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.auth-logo {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 800;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6958ff, #a14eff);
+  box-shadow: 0 5px 20px #7755ff55;
+  flex: none;
+}
+
+.auth-brand h1 {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.auth-brand p {
+  color: #8793b2;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 3px;
+}
+
+.auth-eyebrow {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #c3b5ff;
+  margin-bottom: 12px;
+}
+
+.auth-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 32px 30px;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #27215d, #36327e 55%, #563a9a);
+  border: 1px solid #5a4ca6;
+}
+
+.auth-banner h2 {
+  font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.2;
+  margin-bottom: 12px;
+  max-width: 15ch;
+}
+
+.auth-banner p:not(.auth-eyebrow) {
+  color: #d0cafa;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 36ch;
+}
+
+.auth-banner-star {
+  position: absolute;
+  right: 22px;
+  bottom: 6px;
+  font-size: 92px;
+  color: #ffffff;
+  opacity: 0.12;
+  line-height: 1;
+}
+
+.auth-features {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-features li {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px;
+  border-radius: 13px;
+  background: #111111;
+  border: 1px solid #262626;
+  min-width: 0;
+}
+
+.auth-feature-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  background: #332c68;
+  border-radius: 10px;
+  color: #c1a7ff;
+  font-size: 17px;
+}
+
+.auth-features h3 {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.auth-features p {
+  color: #8793b2;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.auth-bottom {
+  margin-top: auto;
+  color: #59647f;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* ---------- Right: the login / register card ---------- */
+
+.auth-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 40px 24px;
+  min-width: 0;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  background: #111111;
+  border: 1px solid #262626;
+  border-radius: 18px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.45);
+}
+
+.auth-heading {
+  margin-bottom: 22px;
+}
+
+.auth-heading h2 {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.auth-heading p:not(.auth-eyebrow) {
+  color: #8793b2;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 5px;
+  margin-bottom: 22px;
+  background: #0a0a0a;
+  border: 1px solid #262626;
+  border-radius: 11px;
+}
+
+.auth-tabs button {
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #a9b3cc;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-tabs button:hover {
+  color: #ffffff;
+  background: #1a1a1a;
+}
+
+.auth-tabs button.active {
+  color: #ffffff;
+  background: linear-gradient(100deg, #5949e8, #7954e8);
+  box-shadow: 0 5px 18px #6650ec35;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.auth-field label {
+  color: #a9b3cc;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.auth-field input {
+  width: 100%;
+  padding: 13px 14px;
+  background: #0a0a0a;
+  border: 1px solid #333333;
+  border-radius: 9px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.auth-field input::placeholder {
+  color: #59647f;
+}
+
+.auth-field input:focus {
+  border-color: #8870f5;
+  box-shadow: 0 0 0 3px rgba(136, 112, 245, 0.18);
+}
+
+.auth-hint {
+  color: #697593;
+  font-size: 11px;
+}
+
+.auth-message {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.auth-success {
+  color: #bbf7d0;
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(34, 197, 94, 0.35);
+}
+
+.auth-info {
+  color: #d2c5ff;
+  background: rgba(136, 112, 245, 0.12);
+  border-color: rgba(136, 112, 245, 0.35);
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #6653ed, #9451e7);
+  box-shadow: 0 5px 15px #7050df35;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-submit:hover:not(:disabled) {
+  box-shadow: 0 8px 22px #7050df55;
+  transform: translateY(-1px);
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.auth-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #8793b2;
+  font-size: 13px;
+}
+
+.auth-footer button {
+  border: none;
+  background: transparent;
+  color: #c1aaff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-footer button:hover {
+  text-decoration: underline;
+}
+
+.auth-legal {
+  color: #59647f;
+  font-size: 11px;
+}
+
+.auth-tabs button:focus-visible,
+.auth-submit:focus-visible,
+.auth-footer button:focus-visible {
+  outline: 2px solid #c1aaff;
+  outline-offset: 2px;
+}
+
+/* ---------- Smaller screens: one column ---------- */
+
+@media (max-width: 960px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-showcase {
+    border-right: none;
+    border-bottom: 1px solid #1c1c1c;
+    padding: 24px 20px;
+  }
+
+  .auth-features,
+  .auth-bottom {
+    display: none;
+  }
+
+  .auth-banner {
+    padding: 24px 22px;
+  }
+
+  .auth-main {
+    padding: 28px 16px 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 24px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-tabs button,
+  .auth-submit,
+  .auth-field input {
+    transition: none;
+  }
+  .auth-submit:hover:not(:disabled) {
+    transform: none;
+  }
+}
+
+/* PayPlan logo (src/PayPlanLogo.jsx) */
+.auth-logo .logo-mark {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.auth-banner-star .logo-watermark {
+  width: 1em;
+  height: 1em;
+  display: block;
+}
+
+.brand-accent {
+  font-style: normal;
+  color: #c1aaff;
+}

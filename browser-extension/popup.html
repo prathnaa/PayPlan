@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>PayPlan Usage</title>
+  <style>
+    body { width: 300px; margin: 0; padding: 16px; background: #000; color: #fff; font: 13px system-ui, sans-serif; }
+    h1 { font-size: 17px; margin: 0 0 4px; }
+    p { color: #94a3b8; margin: 4px 0 10px; font-size: 12px; }
+    .row { display: flex; gap: 8px; align-items: center; padding: 9px 10px; margin-bottom: 6px; background: #0a0a0a; border: 1px solid #333; border-radius: 10px; }
+    .row span:last-child { margin-left: auto; color: #94a3b8; font-size: 12px; }
+    #list { max-height: 240px; overflow-y: auto; }
+    button { width: 100%; padding: 10px; margin-top: 8px; border: 0; border-radius: 8px; background: #6366f1; color: #fff; font-weight: 700; cursor: pointer; }
+    button.quiet { background: #333; }
+    input[type=text] { box-sizing: border-box; width: 100%; margin-top: 6px; padding: 8px; background: #141414; border: 1px solid #333; border-radius: 8px; color: #fff; }
+    summary { margin-top: 10px; cursor: pointer; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <h1>PayPlan Usage</h1>
+  <p>Tick your subscriptions. Time is counted from the day you installed this.</p>
+  <div id="list"></div>
+  <button id="show">Show my results</button>
+  <details>
+    <summary>Add another website</summary>
+    <form id="add">
+      <input type="text" id="name" placeholder="Name, as in PayPlan" maxlength="40" required>
+      <input type="text" id="address" placeholder="Address, like example.com" maxlength="100" required>
+      <button class="quiet" type="submit">Add</button>
+    </form>
+  </details>
+  <button id="delete" class="quiet">Delete my usage data</button>
+  <p id="message" role="status"></p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
